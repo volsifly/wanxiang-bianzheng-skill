@@ -1,0 +1,7 @@
+interface:
+  display_name: "万象辨证"
+  short_description: "用辨证论治分析复杂问题并生成行动药方"
+  default_prompt: "Use $wanxiang-bianzheng to analyze this complex problem and give me an actionable diagnosis and prescription."
+
+policy:
+  allow_implicit_invocation: true
